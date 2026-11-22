@@ -65,6 +65,22 @@
   },
   {
     "site": "テンポスマート",
+    "property_id": "230073",
+    "name": "ID 230073 【UY1121】立場駅徒歩3分！横浜伊勢原線ロードサイド物件 駐車場14台有り！",
+    "address": "神奈川県横浜市泉区中田西一丁目",
+    "rent": null,
+    "area": 191.6,
+    "walk_minutes": 3,
+    "nearest_station": "0073 【UY1121】立場駅徒歩3分",
+    "floor": "1階",
+    "url": "https://www.temposmart.jp/estates/230073",
+    "image_url": "https://thumbnail.temposmart.jp/thumbnail/public/estates/230073/images/17953446767656tIsybTDOjIo7XPFiE8oC5krjSm.png.webp",
+    "description": "",
+    "is_new": false,
+    "first_seen": "2026-11-22"
+  },
+  {
+    "site": "テンポスマート",
     "property_id": "230027",
     "name": "ID 230027 【京急 神奈川駅徒歩2分】とんかつ店居抜き/1F+2F 40.51坪/重飲食可・",
     "address": "神奈川県横浜市神奈川区青木町",
@@ -74,7 +90,7 @@
     "nearest_station": " 230027 【京急 神奈川駅徒歩2分",
     "floor": "1F",
     "url": "https://www.temposmart.jp/estates/230027",
-    "image_url": "https://thumbnail.temposmart.jp/thumbnail/public/estates/230027/images/17952425468212yCHF6isiDtbhU7ALE5drwv3coa.jpeg.webp",
+    "image_url": "",
     "description": "",
     "is_new": false,
     "first_seen": "2026-11-21"
@@ -202,7 +218,7 @@
     "nearest_station": "28738 ■都筑ふれあいの丘駅 徒歩2分",
     "floor": "1階",
     "url": "https://www.temposmart.jp/estates/228738",
-    "image_url": "https://thumbnail.temposmart.jp/thumbnail/public/estates/228738/images/17948014408586qacCdvIlmLmWhJWqLIkdydaGrR.png.webp",
+    "image_url": "",
     "description": "",
     "is_new": false,
     "first_seen": "2026-11-17"
@@ -298,7 +314,7 @@
     "nearest_station": " 坪単価 ご相談 最寄駅 川崎駅 徒歩 7分",
     "floor": "1階",
     "url": "https://www.temposmart.jp/estates/227380",
-    "image_url": "https://www.temposmart.jp/assets/tenant/images/img_estate_item_noimage_medium.jpg",
+    "image_url": "",
     "description": "",
     "is_new": false,
     "first_seen": "2026-11-10"
@@ -810,7 +826,7 @@
     "nearest_station": "s 神奈川県 横浜市中区 山手駅 徒歩31分",
     "floor": "2階",
     "url": "https://tempodas.com/search/detail/2511010/",
-    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2F99c5b0d7-e055-451c-ba8d-9f0b527eb271%2F2511010.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3D845925472999-compute%2540developer.gserviceaccount.com%252F20261121%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261121T192936Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3D0782680a3386ff75aba92e56818dc34acbf0b648d9ec235f22f08bcd431003fb1fd0836a47ae21fee5eebe874ee541fa56c3e72e2b5433b59bc931d72f713edb64cd022d5d387b0129e27a0d3cbb4129168a3038540a88f4d637873657a54b074a044b434ee0d3a053cc3b0f11bdece10d47d7097fea07bf3f97d35b2e651dbcaeabb83059ef05b135cd71bf10db49ac50974557a7fa279a3d14e5a6b130f88fb7c9fd02e4c27cf4f7f38dc591759e770a1e726d03261881548cb9e0ef5cb17e69bfd938c455bda072a4ffdd1ac4b136a57512b9d7be5ea5b632715cdd018244f3a400c095370d7a135e16a7649c75d846c856aa91b60a347bc3267bbb2283b2&w=1200&q=75",
+    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2F99c5b0d7-e055-451c-ba8d-9f0b527eb271%2F2511010.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3D845925472999-compute%2540developer.gserviceaccount.com%252F20261122%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261122T210900Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3D01cc072335f0ca50f03980846aeac661274b7c07bdde3c130bcfd24ac474b184f67359189499eb6d1c6d4bb87c4f49684d645541f1a3c591c910bd95f904c61f5ea551c10717104d33e5d2a5b66be0424f90c60a25c1354b22cf1a39c3329efc3cbc0d8b70f6104987cbb6cbd30bda36a7563ca27183bef10bf455e58da42360deaf1d2ed02ec51b5a62d4c78298eb9b34cc269800b71b92eeb2f210cc3178b283cc117c29c312e13cce1300908f5bfe31c348334ae8e0b29eedfe7457d17f74f4a4af40648d8d7c6757587751274e0e0063712e5ef99f4a5c854254b45bbbc93f881cf7e2340fcb18a1cfb682142e3bffa306952fb7cfa7b932c321559180cd&w=1200&q=75",
     "description": "",
     "is_new": false,
     "first_seen": "2026-10-17"
@@ -826,7 +842,7 @@
     "nearest_station": "s 神奈川県 横浜市中区 山手駅 徒歩5分",
     "floor": "2階",
     "url": "https://tempodas.com/search/detail/2486412/",
-    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2F059e837f-8fb1-439b-a8fe-ac59b2a29cbd%2F2486412.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3D845925472999-compute%2540developer.gserviceaccount.com%252F20261121%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261121T192936Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3D66f85fdb21be69a4050fee12f941381d5c882a4307ae94d628c5fdef4557af1ce82bcd5976308cca814dc05a1a70b3e0120d51d68579603a5b3d30345b665aa0c39a90fb81ed849afd16a59412919927cc8bdc85865f9d387b66e5e4b652307f9c2ab605b435aeb769eff0009e359d16900c7b14570ea068d6bf5f8122479fb0ac0b29fab95151068a650c939cabf3b18a05fcd6875019c8f5810281ca4db5db885b5a2d81dcd6d938ffea3981fe4bc395d73a7f132880da99e0646ae1fa37337ac3923a59cc263353e2825c075ffc43b80923df0aa8e78edd9c1614ad0b0fec279cbd0c33a660782a7967f7e16b09df864739298d026cbb462155afc3581643&w=1200&q=75",
+    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2F059e837f-8fb1-439b-a8fe-ac59b2a29cbd%2F2486412.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3D845925472999-compute%2540developer.gserviceaccount.com%252F20261122%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261122T210900Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3D7a2d5535cd0524b57ad83c549834d22fc2707cd01cdf8ea22633d2ec932a04b9f2e314875d07c8f4d3130e0b7754f0edf84384a7465f4e364edc1196fc72cbfca1fdfcd8800b94b0ff70f8f4685aca9d986df8b0012e53d8477b3376f0eb1297a99856ee5dceac34ae6763cf2a7e6af3af4281704d6e69c0b2f26ffc1e326c818f02fedef7e285394d845230719e94b794dce5c9759a64719551991b34f905c92931c7f398bc1b3b87249ab8a59ad49e2e235d5a384e8a514555b29a2cb1d2951b5bf9a043a777fa45645612ebe2d79bf8a68ab61ef8a4f22b04a67fd5913a6d826952a50b7bc91ebbed47a8bccb28ac2bb8540cfc6dfb5e6ec447ca660d39ab&w=1200&q=75",
     "description": "",
     "is_new": false,
     "first_seen": "2026-08-24"
@@ -842,7 +858,7 @@
     "nearest_station": "川県 横浜市中区 元町中華街駅駅 徒歩5分",
     "floor": "1階",
     "url": "https://tempodas.com/search/detail/2511139/",
-    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2Ff6ea03b4-d7f2-4a3b-995e-5b662d4839f8%2F2511139.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3D845925472999-compute%2540developer.gserviceaccount.com%252F20261121%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261121T205940Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3D90d3ccd0cd647486eb8dadd36037d452182883fc96b4337880e5367427baba149cf9965f4f8e6dba5f93d3a24f94ee965ada19d7d658529c42cbaa6d05e0125f8f545be0125f634cd860338be058e739a6792602017db04ebdd2722dea1c31f11e570d327a0a10c2c1a4d56efba4f10712e815394e698f07225cb2218b2debe2d57fee9d47ae6672d2f6c1e8cad40add3ed661ba964a50f5ac0a818b5ed0b0a1f72dfda38e3532962a2d04fbd76a2cf1abef754c2ff7c2f591098593cb1d7c71ee66acee7233b4f26bd8a8d56880fe239c2e97f6b9b684fc9e61e94d0c1c41d7ac4fa839bb07b44468db51edff86f96e96d86b09cb4391bcf4e8add7a3a0be4e&w=1200&q=75",
+    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2Ff6ea03b4-d7f2-4a3b-995e-5b662d4839f8%2F2511139.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3D845925472999-compute%2540developer.gserviceaccount.com%252F20261122%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261122T195609Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3D41a89ec998ee4a7b5be65b669926222e34f6e3619af862174b1a779f53619328d41308b585652307ed3aacdb32982baaac0bbef92b2ea900bbd30bd245f159b34321aca181cd5542b8d2e4f41e15ba9709c68970ed1b65cb608ebd419b0be202ada96b43cabc6688ec5a6a901fa54d57c5e3716eb429e92f28ca18c62369bbb4fd803e5a205f21582ac3c94d5dd184f39cbc0f4b213ef99d0594474ce7e0f340091994d49c339278bd930685893b4184c0ef5266289d100079daa4f1d42b13e33579245e8fd99fbbc223e5d5b47597d6482a675e83213b82696732fe768ddce7dbffd897e4ba6419abbbd795c26f0e941e0c8c180974ea6417031f4a6bb43877&w=1200&q=75",
     "description": "",
     "is_new": false,
     "first_seen": "2026-10-08"
@@ -961,6 +977,22 @@
   },
   {
     "site": "アットホーム",
+    "property_id": "6992955886",
+    "name": "ライブリー三田 101",
+    "address": "川崎市多摩区三田１丁目",
+    "rent": 390000,
+    "area": 124.85,
+    "walk_minutes": 6,
+    "nearest_station": "",
+    "floor": "",
+    "url": "https://www.athome.co.jp/rent_store/6992955886/",
+    "image_url": "",
+    "description": "",
+    "is_new": false,
+    "first_seen": "2026-11-22"
+  },
+  {
+    "site": "アットホーム",
     "property_id": "6992893413",
     "name": "レジデンス清末７ 1階の貸店舗・事務所",
     "address": "川崎市麻生区百合丘２丁目",
@@ -974,6 +1006,22 @@
     "description": "",
     "is_new": false,
     "first_seen": "2026-11-17"
+  },
+  {
+    "site": "アットホーム",
+    "property_id": "6968784672",
+    "name": "川崎市多摩区 三田１丁目(生田駅) の貸店舗",
+    "address": "川崎市多摩区三田１丁目",
+    "rent": 429000,
+    "area": 124.85,
+    "walk_minutes": 4,
+    "nearest_station": "",
+    "floor": "",
+    "url": "https://www.athome.co.jp/rent_store/6968784672/",
+    "image_url": "",
+    "description": "",
+    "is_new": false,
+    "first_seen": "2026-11-22"
   },
   {
     "site": "アットホーム",
@@ -1009,7 +1057,7 @@
   },
   {
     "site": "アットホーム",
-    "property_id": "6992275286",
+    "property_id": "6992908039",
     "name": "川崎市中原区 宮内１丁目(武蔵小杉駅) の貸店舗 2階/4階建",
     "address": "川崎市中原区宮内１丁目",
     "rent": 545600,
@@ -1017,11 +1065,11 @@
     "walk_minutes": null,
     "nearest_station": "",
     "floor": "2階",
-    "url": "https://www.athome.co.jp/rent_store/6992275286/",
+    "url": "https://www.athome.co.jp/rent_store/6992908039/",
     "image_url": "",
     "description": "",
     "is_new": false,
-    "first_seen": "2026-11-17"
+    "first_seen": "2026-11-22"
   },
   {
     "site": "アットホーム",
@@ -1038,5 +1086,21 @@
     "description": "",
     "is_new": false,
     "first_seen": "2026-11-17"
+  },
+  {
+    "site": "アットホーム",
+    "property_id": "6991532607",
+    "name": "ベル・ソーレ 1階～2階部分の貸店舗・事務所",
+    "address": "川崎市高津区久末",
+    "rent": 600000,
+    "area": 158.02,
+    "walk_minutes": 30,
+    "nearest_station": "",
+    "floor": "",
+    "url": "https://www.athome.co.jp/rent_store/6991532607/",
+    "image_url": "",
+    "description": "",
+    "is_new": false,
+    "first_seen": "2026-11-22"
   }
 ]
