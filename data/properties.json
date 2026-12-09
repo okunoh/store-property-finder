@@ -49,6 +49,38 @@
   },
   {
     "site": "テンポスマート",
+    "property_id": "233814",
+    "name": "ID 233814 【UY1209】貴重な東戸塚駅徒歩2分！問い合わせが多い為のお早めにご連絡くださ",
+    "address": "神奈川県横浜市戸塚区品濃町",
+    "rent": null,
+    "area": 276.0,
+    "walk_minutes": 2,
+    "nearest_station": " 【UY1209】貴重な東戸塚駅徒歩2分",
+    "floor": "2階",
+    "url": "https://www.temposmart.jp/estates/233814",
+    "image_url": "https://thumbnail.temposmart.jp/thumbnail/public/estates/233814/images/17967770430631zjkkAIZQfHU3wYg5qjh9sxVZ0A.png.webp",
+    "description": "",
+    "is_new": false,
+    "first_seen": "2026-12-09"
+  },
+  {
+    "site": "テンポスマート",
+    "property_id": "233721",
+    "name": "ID 233721 ■北山田駅 徒歩11分 1F 現況:耳鼻科跡物件 【飲食不可、歯科・病院・クリニ",
+    "address": "神奈川県横浜市都筑区牛久保一丁目",
+    "rent": 385000,
+    "area": 119.67,
+    "walk_minutes": 11,
+    "nearest_station": "ID 233721 ■北山田駅 徒歩11分",
+    "floor": "1階",
+    "url": "https://www.temposmart.jp/estates/233721",
+    "image_url": "",
+    "description": "",
+    "is_new": false,
+    "first_seen": "2026-12-09"
+  },
+  {
+    "site": "テンポスマート",
     "property_id": "233569",
     "name": "ID 233569 山手駅徒歩31分／26坪／和食居抜き 賃料 473,000 円 (税込) 坪単価",
     "address": "神奈川県横浜市中区本牧三之谷",
@@ -58,7 +90,7 @@
     "nearest_station": "ID 233569 山手駅徒歩31分",
     "floor": "2階",
     "url": "https://www.temposmart.jp/estates/233569",
-    "image_url": "https://thumbnail.temposmart.jp/thumbnail/public/estates/233569/images/17966953627391i8LEEaqAJqQcOVjx0hhIskCI4z.jpg.webp",
+    "image_url": "",
     "description": "",
     "is_new": false,
     "first_seen": "2026-12-08"
@@ -90,7 +122,7 @@
     "nearest_station": "ID 233386 ■矢向駅 徒歩4分",
     "floor": "1階",
     "url": "https://www.temposmart.jp/estates/233386",
-    "image_url": "",
+    "image_url": "https://thumbnail.temposmart.jp/thumbnail/public/estates/233386/images/179662640384149e8BjUoVZyDMS7bplXBxgmcUKs.png.webp",
     "description": "",
     "is_new": false,
     "first_seen": "2026-12-08"
@@ -138,7 +170,7 @@
     "nearest_station": "ID 233033 ■江田駅 徒歩14分",
     "floor": "1階",
     "url": "https://www.temposmart.jp/estates/233033",
-    "image_url": "https://www.temposmart.jp/assets/tenant/images/img_estate_item_noimage_medium.jpg",
+    "image_url": "",
     "description": "",
     "is_new": false,
     "first_seen": "2026-12-04"
@@ -234,7 +266,7 @@
     "nearest_station": "253 円/坪 最寄駅 新丸子駅 徒歩 5分",
     "floor": "2階",
     "url": "https://www.temposmart.jp/estates/231849",
-    "image_url": "",
+    "image_url": "https://thumbnail.temposmart.jp/thumbnail/public/estates/231849/images/17960377396362o5avP5TAs11qsr3kdRA75B2Voe.jpg.webp",
     "description": "",
     "is_new": false,
     "first_seen": "2026-12-01"
@@ -318,22 +350,6 @@
     "description": "",
     "is_new": false,
     "first_seen": "2026-11-25"
-  },
-  {
-    "site": "テンポスマート",
-    "property_id": "230094",
-    "name": "ID 230094 生田駅 徒歩4分 1F 現況:その他 その他居抜きなど物件 【飲食不可】 賃料 ",
-    "address": "神奈川県川崎市多摩区三田一丁目",
-    "rent": 429000,
-    "area": 124.83,
-    "walk_minutes": 4,
-    "nearest_station": "ID 230094 生田駅 徒歩4分",
-    "floor": "1階",
-    "url": "https://www.temposmart.jp/estates/230094",
-    "image_url": "",
-    "description": "",
-    "is_new": false,
-    "first_seen": "2026-11-22"
   },
   {
     "site": "テナント.biz",
@@ -810,7 +826,7 @@
     "nearest_station": " 神奈川県 横浜市金沢区 六浦駅 徒歩28分",
     "floor": "2階",
     "url": "https://tempodas.com/search/detail/2642928/",
-    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2Fdd629d05-139d-4073-987e-6c897656dbe1%2F2642928.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3Drt-tempodas-server%2540rcl-tempodas.iam.gserviceaccount.com%252F20261207%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261207T204330Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3Dc0731297eb8c7cc88b378e313e4591e45091e24be71c7f8a2c7f7cf50c2dfddafb849bc5c76d89cbe1d014295278078809b4315b783b77b1cdda3642ebfd2a6ec008391ae43611ca8e8ac19284043d939627b2dd7608a81a632d24b19b67ad86f7927d4e763b94b4e2445b673efac7902604903773b5fd3fe94ae81c84014b9986b941621472e66ba5c5511f1c6fa032434f204e7b7df9926766ac90254120797b4baac1756bb1285253c7673fdd510d661c6e61fa768b6550f76226eafbf36541ef4958d23c33ac734aa33042e1b0bd28872ba7af447698d51a91808a34595299b7ae27764b8a93ac727f07d075657908ee5624107c92bbe76f467cd2dda718&w=1200&q=75",
+    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2Fdd629d05-139d-4073-987e-6c897656dbe1%2F2642928.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3Drt-tempodas-server%2540rcl-tempodas.iam.gserviceaccount.com%252F20261208%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261208T204416Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3D30cb2c45af6327d8210e5e66958073887e3bfb3f85d798a47f073df952888e4d4c14d6451859b6de8fd29073e38421285cb8106909db5ceff4e6b1312d8257c91a27902c16deda46a143532913bf940da1f8e281393ccba62d21b4204bde261aa653cc8b619e98028c3530a94ec8bfd8a1633df0da47c21d7d2e30f8ff2b0af2782595c598bde7895057e8049f6942c3ee392f7b432b36f4840db5e3a47e284f71d9dfeb0d1be04bbfbe06b9e7d6c951b46b1623ff1cbd19fd65d6604a416f9446ef2951b28ee792757b5acf3e79e28a2d49510a037693d86bdaa41dee25cf3c434576bc624922480e8f4dc0a706a6380727c12016cd66e09c67631fe996cb1f&w=1200&q=75",
     "description": "",
     "is_new": false,
     "first_seen": "2026-11-24"
@@ -826,7 +842,7 @@
     "nearest_station": "神奈川県 横浜市青葉区 長津田駅 徒歩15分",
     "floor": "1階",
     "url": "https://tempodas.com/search/detail/2619699/",
-    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2Fc4fa56f9-b6d1-4a37-9de7-a29362f747a6%2F2619699.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3Drt-tempodas-server%2540rcl-tempodas.iam.gserviceaccount.com%252F20261207%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261207T055734Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3D38a8695f5ee3f164071de123094a661e56daf5c2939fc42c47b8b53b75d0fdf7077420c2aa6e320df9c467fb6bc0b61986b3217c3e777e5716accce392a892125fc1ca641f94c0d1f0a7a293bfc8bb8f27ae64f07d1409584489ea4d1265a284d20f2a8b12f49571aaac77b1d2b7c1a48f6ada4fa024e31393354d1b8e5585721fd4e5ccea45845de2de66717b0e3d38368f7cb8510fd8aea0e972135740673c8d69e8df5f8f9bf675d33e0262f837a0e32d34843340ec60412d61348be955ddf1fc7836bd45395733b12344b0e79b4b81a037725a8da3418aa779c0931e13562f2d093c767a1c7feb298eac4a85fc9f4bc46243897b6aff9dcf472ac54ca054&w=1200&q=75",
+    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2Fc4fa56f9-b6d1-4a37-9de7-a29362f747a6%2F2619699.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3Drt-tempodas-server%2540rcl-tempodas.iam.gserviceaccount.com%252F20261208%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261208T060051Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3D3c08accc62894b6d1b17c6dc9d0f471f5cfc452e980703ed04d199fa679e59a956d7f915b6915069e14c4a57e6e83aba62c29f1a1926f9ec02a7da8151325facb67399157b9d094626406725e12c3c3acae88a91aa33806b3c9bea41920fec88764af9f077f2c114e55bb7c82bfada04f6aefae095819ca51f7c2c5f5360673099e87f4c06968598a1dfebde151e3e970bb008084468e1f187c4b098c970df5ac683a1bd24f26fac7d6d103acbe253c3cd98a25f1d970edd875ea7c39c34234256093136368075f36d311e1bc2846b9dfa69215719674760243bec7414b0a12289608e4ae0a10b7968916f261fe6d2a0f72b6052f4ae38fc5d164ca435fe7664&w=1200&q=75",
     "description": "",
     "is_new": false,
     "first_seen": "2026-11-27"
@@ -842,7 +858,7 @@
     "nearest_station": "川県 横浜市中区 元町・中華街駅 徒歩15分",
     "floor": "2階",
     "url": "https://tempodas.com/search/detail/2654844/",
-    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2F9bce0819-0a16-42ce-b373-c3cf58215065%2F2654844.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3Drt-tempodas-server%2540rcl-tempodas.iam.gserviceaccount.com%252F20261207%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261207T051511Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3D0131484a99afd7e30f38e34a97fc08b791c4cf368c90eb3d236d2c64ee4a556a89579a2eb8b2f82e13784ef2f7a0c186f9007f973086864c7a2e0566d1abd82fc727c33be10a1fcacde7d7cce314f0f3d7931dee001084f867c163397ea4025fbaceaf6a9c6c0bfc116fefccbda18029ba7073250cefec22ba2a00cc12682f6cfa9b8b4459b26e76eb39104b7300ff48a81a47230cc9c95dbd852c69b72cc08e2a067df122b2370ec858bc099fd4a85683c7533950e90774dd37daa75603625153221f18879d35e87edd0437a25d2e88637f57fbe50bf82e3d71cd8511bc32e2b3958cc1d35ab1340fe7ea3a2a70104677c590d7a7c7f00f0a0569f28cb5e0c3&w=1200&q=75",
+    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2F9bce0819-0a16-42ce-b373-c3cf58215065%2F2654844.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3Drt-tempodas-server%2540rcl-tempodas.iam.gserviceaccount.com%252F20261208%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261208T052403Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3D54f9a71b248060b991d25d90827aec5c47e013b394035f90bae7928f0fad1fcfbe68facb746a3722ad99744a92faf59e54951cd81f1e6f83207040022967c2be22fc8ba8dee2246d68d9cd6e2d44288ce84e1c461be3af8143ee9cca5f51b80dab0011e37819acff24452021decb7dbddc4c786f83f6cbf65ba38bb95022629409633901bb02af8b999015dd0e9518281df72c16f71bbbb35bdfe87cee611d0b31a317ae9f085b9e4c09b685c391b9dffdc5e531da0dc907b636a9810dfde3298f7796ea8db9a27edd0bbd9d580e2f854c42772e76b1840e8372983af6b83993aa7f75e3c142a481d46905b08392847439811a32d0b61f471008eb5f1ce1481b&w=1200&q=75",
     "description": "",
     "is_new": false,
     "first_seen": "2026-11-25"
