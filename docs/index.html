@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>店舗物件候補 — 2026年12月11日 07:56</title>
+<title>店舗物件候補 — 2026年12月12日 07:54</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Hiragino Kaku Gothic ProN','Meiryo',sans-serif;background:#f0f2f5;color:#333;font-size:14px}
@@ -95,22 +95,22 @@ footer{text-align:center;padding:16px;font-size:0.73rem;color:#aaa}
 <header>
   <h1>🏪 店舗物件候補リスト</h1>
   <div class="header-meta">
-    <span>2026年12月11日 07:56</span>
+    <span>2026年12月12日 07:54</span>
     <span id="new-pill" class="new-pill new-filter-toggle" onclick="toggleNew()" title="新着のみ表示">
-      🆕 本日の新着 <span class="cnt">7</span>件
+      🆕 本日の新着 <span class="cnt">4</span>件
     </span>
   </div>
 </header>
 
 <div class="summary">
-  <div class="stat"><div class="num" id="total-count">72</div><div class="lbl">総件数</div></div>
-  <div class="stat red"><div class="num">7</div><div class="lbl">新着</div></div>
-  <div class="stat"><div class="num">6</div><div class="lbl">サイト数</div></div>
+  <div class="stat"><div class="num" id="total-count">75</div><div class="lbl">総件数</div></div>
+  <div class="stat red"><div class="num">4</div><div class="lbl">新着</div></div>
+  <div class="stat"><div class="num">7</div><div class="lbl">サイト数</div></div>
   <div class="stat"><div class="num">13</div><div class="lbl">優先1</div></div>
-  <div class="stat"><div class="num">29</div><div class="lbl">優先2</div></div>
+  <div class="stat"><div class="num">32</div><div class="lbl">優先2</div></div>
   <div class="stat"><div class="num">30</div><div class="lbl">優先3</div></div>
-  <div class="stat"><div class="num">40.2万円</div><div class="lbl">平均賃料</div></div>
-  <div class="stat"><div class="num">176㎡</div><div class="lbl">平均面積</div></div>
+  <div class="stat"><div class="num">39.9万円</div><div class="lbl">平均賃料</div></div>
+  <div class="stat"><div class="num">173㎡</div><div class="lbl">平均面積</div></div>
 </div>
 
 <div class="conditions">
@@ -121,50 +121,12 @@ footer{text-align:center;padding:16px;font-size:0.73rem;color:#aaa}
   <div class="tab-group"><button class="tab active" data-status="all" onclick="filterStatus('all',this)">すべて<span class="tab-cnt"></span></button><button class="tab" data-status="未調査" onclick="filterStatus('未調査',this)">未調査<span class="tab-cnt"></span></button><button class="tab" data-status="調査中" onclick="filterStatus('調査中',this)">調査中<span class="tab-cnt"></span></button><button class="tab" data-status="検討中" onclick="filterStatus('検討中',this)">検討中<span class="tab-cnt"></span></button></div>
   <div class="sep"></div>
   <button id="btn-new-only" class="tab new-filter-toggle" onclick="toggleNew()" aria-pressed="false">新着のみ</button>
-  <select class="site-sel" onchange="filterSite(this)"><option value="all">すべてのサイト</option><option value="HOMES">HOMES</option><option value="アットホーム">アットホーム</option><option value="テナント.biz">テナント.biz</option><option value="テナントショップ">テナントショップ</option><option value="テンポスマート">テンポスマート</option><option value="テンポダス">テンポダス</option></select>
+  <select class="site-sel" onchange="filterSite(this)"><option value="all">すべてのサイト</option><option value="HOMES">HOMES</option><option value="アットホーム">アットホーム</option><option value="テナント.biz">テナント.biz</option><option value="テナントショップ">テナントショップ</option><option value="テンポスマート">テンポスマート</option><option value="テンポダス">テンポダス</option><option value="店舗ネットワーク">店舗ネットワーク</option></select>
   <button class="btn-export" onclick="exportStatus()">💾 ダウンロード</button>
   <button id="btn-sync" class="btn-sync" onclick="githubSync()">🔄 GitHub同期</button>
 </div>
 
 <div id="main-grid" class="grid">
-<div class="card" data-key="テナントショップ:e-177867" data-site="テナントショップ" data-status="未調査" data-new="true" data-first-seen="2026-12-11">
-  <div class="card-top">
-    <span class="priority-badge p1">優先1</span>
-    <span class="site-badge" style="background:#ede7f6;color:#4527a0">テナントショップ</span>
-    <span class="card-name"><a href="https://www.tenant-shop.com/detail/e-177867/" target="_blank" rel="noopener">横浜市港北区 賃貸店舗・事務所 トップページ | 不動産会社様へ クロノス新綱島 HOME &gt; 神奈</a></span>
-  </div>
-  <div class="card-rent">33万円</div>
-  <div class="card-specs">
-    <span class="spec"><span class="sk">面積</span> <span class="sv">137.0㎡ (41.4坪)</span></span>
-    <span class="spec"><span class="sk">徒歩</span> <span class="sv">16分</span></span>
-    <span class="spec"><span class="sk">階</span> <span class="sv">1階</span></span>
-  </div>
-  <div class="card-location">📍 横浜市港北区</div>
-  <textarea class="note-input" placeholder="メモ" oninput="setNote('テナントショップ:e-177867', this.value)"></textarea>
-  <div class="card-footer">
-    <select class="status-sel" onchange="setStatus('テナントショップ:e-177867', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
-    <a class="card-link" href="https://www.tenant-shop.com/detail/e-177867/" target="_blank" rel="noopener">詳細 →</a>
-  </div>
-</div>
-<div class="card" data-key="テンポスマート:233472" data-site="テンポスマート" data-status="未調査" data-new="true" data-first-seen="2026-12-11">
-  <div class="card-top">
-    <span class="priority-badge p1">優先1</span>
-    <span class="site-badge" style="background:#e8f5e9;color:#2e7d32">テンポスマート</span>
-    <span class="card-name"><a href="https://www.temposmart.jp/estates/233472" target="_blank" rel="noopener">ID 233472 上星川駅 徒歩18分 1F バス通り沿い 【業種相談】 賃料 275,000 円</a></span>
-  </div>
-  <div class="card-rent">27.5万円</div>
-  <div class="card-specs">
-    <span class="spec"><span class="sk">面積</span> <span class="sv">138.0㎡ (41.7坪)</span></span>
-    <span class="spec"><span class="sk">徒歩</span> <span class="sv">18分</span></span>
-    <span class="spec"><span class="sk">階</span> <span class="sv">1階</span></span>
-  </div>
-  <div class="card-location">🚉 ID 233472 上星川駅 徒歩18分　📍 神奈川県横浜市保土ケ谷区川島町</div>
-  <textarea class="note-input" placeholder="メモ" oninput="setNote('テンポスマート:233472', this.value)"></textarea>
-  <div class="card-footer">
-    <select class="status-sel" onchange="setStatus('テンポスマート:233472', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
-    <a class="card-link" href="https://www.temposmart.jp/estates/233472" target="_blank" rel="noopener">詳細 →</a>
-  </div>
-</div>
 <div class="card" data-key="HOMES:39040010000823" data-site="HOMES" data-status="未調査" data-new="false" data-first-seen="2026-10-21">
   <div class="card-top">
     <span class="priority-badge p1">優先1</span>
@@ -317,6 +279,44 @@ footer{text-align:center;padding:16px;font-size:0.73rem;color:#aaa}
     <a class="card-link" href="https://www.tenanto-office.biz/detail.php?id=64098" target="_blank" rel="noopener">詳細 →</a>
   </div>
 </div>
+<div class="card" data-key="テナントショップ:e-177867" data-site="テナントショップ" data-status="未調査" data-new="false" data-first-seen="2026-12-11">
+  <div class="card-top">
+    <span class="priority-badge p1">優先1</span>
+    <span class="site-badge" style="background:#ede7f6;color:#4527a0">テナントショップ</span>
+    <span class="card-name"><a href="https://www.tenant-shop.com/detail/e-177867/" target="_blank" rel="noopener">横浜市港北区 賃貸店舗・事務所 トップページ | 不動産会社様へ クロノス新綱島 HOME &gt; 神奈</a></span>
+  </div>
+  <div class="card-rent">33万円</div>
+  <div class="card-specs">
+    <span class="spec"><span class="sk">面積</span> <span class="sv">137.0㎡ (41.4坪)</span></span>
+    <span class="spec"><span class="sk">徒歩</span> <span class="sv">16分</span></span>
+    <span class="spec"><span class="sk">階</span> <span class="sv">1階</span></span>
+  </div>
+  <div class="card-location">📍 横浜市港北区</div>
+  <textarea class="note-input" placeholder="メモ" oninput="setNote('テナントショップ:e-177867', this.value)"></textarea>
+  <div class="card-footer">
+    <select class="status-sel" onchange="setStatus('テナントショップ:e-177867', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
+    <a class="card-link" href="https://www.tenant-shop.com/detail/e-177867/" target="_blank" rel="noopener">詳細 →</a>
+  </div>
+</div>
+<div class="card" data-key="テンポスマート:233472" data-site="テンポスマート" data-status="未調査" data-new="false" data-first-seen="2026-12-11">
+  <div class="card-top">
+    <span class="priority-badge p1">優先1</span>
+    <span class="site-badge" style="background:#e8f5e9;color:#2e7d32">テンポスマート</span>
+    <span class="card-name"><a href="https://www.temposmart.jp/estates/233472" target="_blank" rel="noopener">ID 233472 上星川駅 徒歩18分 1F バス通り沿い 【業種相談】 賃料 275,000 円</a></span>
+  </div>
+  <div class="card-rent">27.5万円</div>
+  <div class="card-specs">
+    <span class="spec"><span class="sk">面積</span> <span class="sv">138.0㎡ (41.7坪)</span></span>
+    <span class="spec"><span class="sk">徒歩</span> <span class="sv">18分</span></span>
+    <span class="spec"><span class="sk">階</span> <span class="sv">1階</span></span>
+  </div>
+  <div class="card-location">🚉 ID 233472 上星川駅 徒歩18分　📍 神奈川県横浜市保土ケ谷区川島町</div>
+  <textarea class="note-input" placeholder="メモ" oninput="setNote('テンポスマート:233472', this.value)"></textarea>
+  <div class="card-footer">
+    <select class="status-sel" onchange="setStatus('テンポスマート:233472', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
+    <a class="card-link" href="https://www.temposmart.jp/estates/233472" target="_blank" rel="noopener">詳細 →</a>
+  </div>
+</div>
 <div class="card" data-key="テンポスマート:233095" data-site="テンポスマート" data-status="未調査" data-new="false" data-first-seen="2026-12-05">
   <div class="card-top">
     <span class="priority-badge p1">優先1</span>
@@ -374,42 +374,80 @@ footer{text-align:center;padding:16px;font-size:0.73rem;color:#aaa}
     <a class="card-link" href="https://www.temposmart.jp/estates/231519" target="_blank" rel="noopener">詳細 →</a>
   </div>
 </div>
-<div class="card" data-key="テンポスマート:234435" data-site="テンポスマート" data-status="未調査" data-new="true" data-first-seen="2026-12-11">
+<div class="card" data-key="店舗ネットワーク:00000000000000090284" data-site="店舗ネットワーク" data-status="未調査" data-new="true" data-first-seen="2026-12-12">
   <div class="card-top">
     <span class="priority-badge p2">優先2</span>
-    <span class="site-badge" style="background:#e8f5e9;color:#2e7d32">テンポスマート</span>
-    <span class="card-name"><a href="https://www.temposmart.jp/estates/234435" target="_blank" rel="noopener">ID 234435 戸塚駅 徒歩10分 1F〜2F 現況:そば・うどん・麺類 飲食居抜き物件 【飲食</a></span>
+    <span class="site-badge" style="background:#e1f5fe;color:#0277bd">店舗ネットワーク</span>
+    <span class="card-name"><a href="https://www.temponw.com/store_detail?source_system_code=99&amp;item_no=00000000000000090284&amp;prefectures_code=14" target="_blank" rel="noopener">シルバープラザビル 2階 賃料 月額 49.5万円 税込 所在地 神奈川県横浜市瀬谷区瀬谷４丁目5 </a></span>
   </div>
-  <div class="card-rent">38.5万円</div>
+  <div class="card-rent">49.5万円</div>
   <div class="card-specs">
-    <span class="spec"><span class="sk">面積</span> <span class="sv">148.3㎡ (44.9坪)</span></span>
-    <span class="spec"><span class="sk">徒歩</span> <span class="sv">10分</span></span>
-    <span class="spec"><span class="sk">階</span> <span class="sv">1F</span></span>
-  </div>
-  <div class="card-location">🚉 ID 234435 戸塚駅 徒歩10分　📍 神奈川県横浜市戸塚区戸塚町</div>
-  <textarea class="note-input" placeholder="メモ" oninput="setNote('テンポスマート:234435', this.value)"></textarea>
-  <div class="card-footer">
-    <select class="status-sel" onchange="setStatus('テンポスマート:234435', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
-    <a class="card-link" href="https://www.temposmart.jp/estates/234435" target="_blank" rel="noopener">詳細 →</a>
-  </div>
-</div>
-<div class="card" data-key="テンポダス:2696148" data-site="テンポダス" data-status="未調査" data-new="true" data-first-seen="2026-12-11">
-  <div class="card-top">
-    <span class="priority-badge p2">優先2</span>
-    <span class="site-badge" style="background:#e8f4ea;color:#2e7d32">テンポダス</span>
-    <span class="card-name"><a href="https://tempodas.com/search/detail/2696148/" target="_blank" rel="noopener">不動産会社の方 （新しいタブで開く） 居抜き売却を検討中の方 （新しいタブで開く） 物件を探す 内装</a></span>
-  </div>
-  <div class="card-rent">9,000円</div>
-  <div class="card-specs">
-    <span class="spec"><span class="sk">面積</span> <span class="sv">243.0㎡ (73.5坪)</span></span>
-    <span class="spec"><span class="sk">徒歩</span> <span class="sv">10分</span></span>
+    <span class="spec"><span class="sk">面積</span> <span class="sv">135.8㎡ (41.1坪)</span></span>
+    <span class="spec"><span class="sk">徒歩</span> <span class="sv">—</span></span>
     <span class="spec"><span class="sk">階</span> <span class="sv">2階</span></span>
   </div>
-  <div class="card-location">🚉 神奈川県 横浜市青葉区 市が尾駅 徒歩1　📍 神奈川県横浜市青葉区の店舗物件</div>
-  <textarea class="note-input" placeholder="メモ" oninput="setNote('テンポダス:2696148', this.value)"></textarea>
+  <div class="card-location">📍 神奈川県横浜市瀬谷区瀬谷４丁目5</div>
+  <textarea class="note-input" placeholder="メモ" oninput="setNote('店舗ネットワーク:00000000000000090284', this.value)"></textarea>
   <div class="card-footer">
-    <select class="status-sel" onchange="setStatus('テンポダス:2696148', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
-    <a class="card-link" href="https://tempodas.com/search/detail/2696148/" target="_blank" rel="noopener">詳細 →</a>
+    <select class="status-sel" onchange="setStatus('店舗ネットワーク:00000000000000090284', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
+    <a class="card-link" href="https://www.temponw.com/store_detail?source_system_code=99&amp;item_no=00000000000000090284&amp;prefectures_code=14" target="_blank" rel="noopener">詳細 →</a>
+  </div>
+</div>
+<div class="card" data-key="店舗ネットワーク:00000000000220011051" data-site="店舗ネットワーク" data-status="未調査" data-new="true" data-first-seen="2026-12-12">
+  <div class="card-top">
+    <span class="priority-badge p2">優先2</span>
+    <span class="site-badge" style="background:#e1f5fe;color:#0277bd">店舗ネットワーク</span>
+    <span class="card-name"><a href="https://www.temponw.com/store_detail?source_system_code=01&amp;item_no=00000000000220011051&amp;prefectures_code=14" target="_blank" rel="noopener">ネスティングパーク黒川 １階 ポイント ここで 人生、いーとこ どり 働く、遊ぶ、暮らすのあいだ。ネ</a></span>
+  </div>
+  <div class="card-rent">要確認</div>
+  <div class="card-specs">
+    <span class="spec"><span class="sk">面積</span> <span class="sv">199.2㎡ (60.3坪)</span></span>
+    <span class="spec"><span class="sk">徒歩</span> <span class="sv">—</span></span>
+    <span class="spec"><span class="sk">階</span> <span class="sv">１階</span></span>
+  </div>
+  <div class="card-location">📍 神奈川県川崎市麻生区南黒川4-2</div>
+  <textarea class="note-input" placeholder="メモ" oninput="setNote('店舗ネットワーク:00000000000220011051', this.value)"></textarea>
+  <div class="card-footer">
+    <select class="status-sel" onchange="setStatus('店舗ネットワーク:00000000000220011051', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
+    <a class="card-link" href="https://www.temponw.com/store_detail?source_system_code=01&amp;item_no=00000000000220011051&amp;prefectures_code=14" target="_blank" rel="noopener">詳細 →</a>
+  </div>
+</div>
+<div class="card" data-key="店舗ネットワーク:00000000000230305004" data-site="店舗ネットワーク" data-status="未調査" data-new="true" data-first-seen="2026-12-12">
+  <div class="card-top">
+    <span class="priority-badge p2">優先2</span>
+    <span class="site-badge" style="background:#e1f5fe;color:#0277bd">店舗ネットワーク</span>
+    <span class="card-name"><a href="https://www.temponw.com/store_detail?source_system_code=01&amp;item_no=00000000000230305004&amp;prefectures_code=14" target="_blank" rel="noopener">フェニックス大口 トランクルーム ＮＯ．７ ポイント JR横浜線『大口』駅（東口）徒歩2分！トランク</a></span>
+  </div>
+  <div class="card-rent">2.1万円</div>
+  <div class="card-specs">
+    <span class="spec"><span class="sk">面積</span> <span class="sv">—</span></span>
+    <span class="spec"><span class="sk">徒歩</span> <span class="sv">2分</span></span>
+    <span class="spec"><span class="sk">階</span> <span class="sv">2階</span></span>
+  </div>
+  <div class="card-location">📍 神奈川県横浜市神奈川区入江2丁目19-8</div>
+  <textarea class="note-input" placeholder="メモ" oninput="setNote('店舗ネットワーク:00000000000230305004', this.value)"></textarea>
+  <div class="card-footer">
+    <select class="status-sel" onchange="setStatus('店舗ネットワーク:00000000000230305004', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
+    <a class="card-link" href="https://www.temponw.com/store_detail?source_system_code=01&amp;item_no=00000000000230305004&amp;prefectures_code=14" target="_blank" rel="noopener">詳細 →</a>
+  </div>
+</div>
+<div class="card" data-key="店舗ネットワーク:00000000000250003008" data-site="店舗ネットワーク" data-status="未調査" data-new="true" data-first-seen="2026-12-12">
+  <div class="card-top">
+    <span class="priority-badge p2">優先2</span>
+    <span class="site-badge" style="background:#e1f5fe;color:#0277bd">店舗ネットワーク</span>
+    <span class="card-name"><a href="https://www.temponw.com/store_detail?source_system_code=01&amp;item_no=00000000000250003008&amp;prefectures_code=14" target="_blank" rel="noopener">下末吉４丁目店舗 ポイント 前面ガラス張りの１階スケルトン店舗！【外壁塗装済】1棟貸も可能です！！ </a></span>
+  </div>
+  <div class="card-rent">55万円</div>
+  <div class="card-specs">
+    <span class="spec"><span class="sk">面積</span> <span class="sv">116.6㎡ (35.3坪)</span></span>
+    <span class="spec"><span class="sk">徒歩</span> <span class="sv">—</span></span>
+    <span class="spec"><span class="sk">階</span> <span class="sv">１階</span></span>
+  </div>
+  <div class="card-location">📍 神奈川県横浜市鶴見区下末吉4丁目28-17</div>
+  <textarea class="note-input" placeholder="メモ" oninput="setNote('店舗ネットワーク:00000000000250003008', this.value)"></textarea>
+  <div class="card-footer">
+    <select class="status-sel" onchange="setStatus('店舗ネットワーク:00000000000250003008', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
+    <a class="card-link" href="https://www.temponw.com/store_detail?source_system_code=01&amp;item_no=00000000000250003008&amp;prefectures_code=14" target="_blank" rel="noopener">詳細 →</a>
   </div>
 </div>
 <div class="card" data-key="HOMES:1150050043285" data-site="HOMES" data-status="未調査" data-new="false" data-first-seen="2026-10-22">
@@ -716,6 +754,25 @@ footer{text-align:center;padding:16px;font-size:0.73rem;color:#aaa}
     <a class="card-link" href="https://www.tenant-shop.com/detail/e-177797/" target="_blank" rel="noopener">詳細 →</a>
   </div>
 </div>
+<div class="card" data-key="テンポスマート:234435" data-site="テンポスマート" data-status="未調査" data-new="false" data-first-seen="2026-12-11">
+  <div class="card-top">
+    <span class="priority-badge p2">優先2</span>
+    <span class="site-badge" style="background:#e8f5e9;color:#2e7d32">テンポスマート</span>
+    <span class="card-name"><a href="https://www.temposmart.jp/estates/234435" target="_blank" rel="noopener">ID 234435 戸塚駅 徒歩10分 1F〜2F 現況:そば・うどん・麺類 飲食居抜き物件 【飲食</a></span>
+  </div>
+  <div class="card-rent">38.5万円</div>
+  <div class="card-specs">
+    <span class="spec"><span class="sk">面積</span> <span class="sv">148.3㎡ (44.9坪)</span></span>
+    <span class="spec"><span class="sk">徒歩</span> <span class="sv">10分</span></span>
+    <span class="spec"><span class="sk">階</span> <span class="sv">1F</span></span>
+  </div>
+  <div class="card-location">🚉 ID 234435 戸塚駅 徒歩10分　📍 神奈川県横浜市戸塚区戸塚町</div>
+  <textarea class="note-input" placeholder="メモ" oninput="setNote('テンポスマート:234435', this.value)"></textarea>
+  <div class="card-footer">
+    <select class="status-sel" onchange="setStatus('テンポスマート:234435', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
+    <a class="card-link" href="https://www.temposmart.jp/estates/234435" target="_blank" rel="noopener">詳細 →</a>
+  </div>
+</div>
 <div class="card" data-key="テンポスマート:234123" data-site="テンポスマート" data-status="未調査" data-new="false" data-first-seen="2026-12-10">
   <div class="card-top">
     <span class="priority-badge p2">優先2</span>
@@ -868,25 +925,6 @@ footer{text-align:center;padding:16px;font-size:0.73rem;color:#aaa}
     <a class="card-link" href="https://www.temposmart.jp/estates/231209" target="_blank" rel="noopener">詳細 →</a>
   </div>
 </div>
-<div class="card" data-key="テンポスマート:231102" data-site="テンポスマート" data-status="未調査" data-new="false" data-first-seen="2026-11-27">
-  <div class="card-top">
-    <span class="priority-badge p2">優先2</span>
-    <span class="site-badge" style="background:#e8f5e9;color:#2e7d32">テンポスマート</span>
-    <span class="card-name"><a href="https://www.temposmart.jp/estates/231102" target="_blank" rel="noopener">ID 231102 屏風ヶ浦駅徒歩15分／44万円／76.7坪／【飲食不可】 賃料 440,000 </a></span>
-  </div>
-  <div class="card-rent">44万円</div>
-  <div class="card-specs">
-    <span class="spec"><span class="sk">面積</span> <span class="sv">253.5㎡ (76.7坪)</span></span>
-    <span class="spec"><span class="sk">徒歩</span> <span class="sv">15分</span></span>
-    <span class="spec"><span class="sk">階</span> <span class="sv">2階</span></span>
-  </div>
-  <div class="card-location">🚉 ID 231102 屏風ヶ浦駅徒歩15分　📍 神奈川県横浜市港南区笹下三丁目</div>
-  <textarea class="note-input" placeholder="メモ" oninput="setNote('テンポスマート:231102', this.value)"></textarea>
-  <div class="card-footer">
-    <select class="status-sel" onchange="setStatus('テンポスマート:231102', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
-    <a class="card-link" href="https://www.temposmart.jp/estates/231102" target="_blank" rel="noopener">詳細 →</a>
-  </div>
-</div>
 <div class="card" data-key="テンポダス:2642928" data-site="テンポダス" data-status="未調査" data-new="false" data-first-seen="2026-11-24">
   <div class="card-top">
     <span class="priority-badge p2">優先2</span>
@@ -906,6 +944,25 @@ footer{text-align:center;padding:16px;font-size:0.73rem;color:#aaa}
     <a class="card-link" href="https://tempodas.com/search/detail/2642928/" target="_blank" rel="noopener">詳細 →</a>
   </div>
 </div>
+<div class="card" data-key="テンポダス:2696148" data-site="テンポダス" data-status="未調査" data-new="false" data-first-seen="2026-12-11">
+  <div class="card-top">
+    <span class="priority-badge p2">優先2</span>
+    <span class="site-badge" style="background:#e8f4ea;color:#2e7d32">テンポダス</span>
+    <span class="card-name"><a href="https://tempodas.com/search/detail/2696148/" target="_blank" rel="noopener">不動産会社の方 （新しいタブで開く） 居抜き売却を検討中の方 （新しいタブで開く） 物件を探す 内装</a></span>
+  </div>
+  <div class="card-rent">9,000円</div>
+  <div class="card-specs">
+    <span class="spec"><span class="sk">面積</span> <span class="sv">243.0㎡ (73.5坪)</span></span>
+    <span class="spec"><span class="sk">徒歩</span> <span class="sv">10分</span></span>
+    <span class="spec"><span class="sk">階</span> <span class="sv">2階</span></span>
+  </div>
+  <div class="card-location">🚉 神奈川県 横浜市青葉区 市が尾駅 徒歩1　📍 神奈川県横浜市青葉区の店舗物件</div>
+  <textarea class="note-input" placeholder="メモ" oninput="setNote('テンポダス:2696148', this.value)"></textarea>
+  <div class="card-footer">
+    <select class="status-sel" onchange="setStatus('テンポダス:2696148', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
+    <a class="card-link" href="https://tempodas.com/search/detail/2696148/" target="_blank" rel="noopener">詳細 →</a>
+  </div>
+</div>
 <div class="card" data-key="テンポダス:2619699" data-site="テンポダス" data-status="未調査" data-new="false" data-first-seen="2026-11-27">
   <div class="card-top">
     <span class="priority-badge p2">優先2</span>
@@ -923,63 +980,6 @@ footer{text-align:center;padding:16px;font-size:0.73rem;color:#aaa}
   <div class="card-footer">
     <select class="status-sel" onchange="setStatus('テンポダス:2619699', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
     <a class="card-link" href="https://tempodas.com/search/detail/2619699/" target="_blank" rel="noopener">詳細 →</a>
-  </div>
-</div>
-<div class="card" data-key="アットホーム:6988624750" data-site="アットホーム" data-status="未調査" data-new="true" data-first-seen="2026-12-11">
-  <div class="card-top">
-    <span class="priority-badge p3">優先3</span>
-    <span class="site-badge" style="background:#fff3e0;color:#e65100">アットホーム</span>
-    <span class="card-name"><a href="https://www.athome.co.jp/rent_store/6988624750/" target="_blank" rel="noopener">宮川マンション 1階の貸店舗</a></span>
-  </div>
-  <div class="card-rent">17.9万円</div>
-  <div class="card-specs">
-    <span class="spec"><span class="sk">面積</span> <span class="sv">119.7㎡ (36.2坪)</span></span>
-    <span class="spec"><span class="sk">徒歩</span> <span class="sv">14分</span></span>
-    <span class="spec"><span class="sk">階</span> <span class="sv">1階</span></span>
-  </div>
-  <div class="card-location">📍 川崎市川崎区浜町１丁目</div>
-  <textarea class="note-input" placeholder="メモ" oninput="setNote('アットホーム:6988624750', this.value)"></textarea>
-  <div class="card-footer">
-    <select class="status-sel" onchange="setStatus('アットホーム:6988624750', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
-    <a class="card-link" href="https://www.athome.co.jp/rent_store/6988624750/" target="_blank" rel="noopener">詳細 →</a>
-  </div>
-</div>
-<div class="card" data-key="テナントショップ:e-177852" data-site="テナントショップ" data-status="未調査" data-new="true" data-first-seen="2026-12-11">
-  <div class="card-top">
-    <span class="priority-badge p3">優先3</span>
-    <span class="site-badge" style="background:#ede7f6;color:#4527a0">テナントショップ</span>
-    <span class="card-name"><a href="https://www.tenant-shop.com/detail/e-177852/" target="_blank" rel="noopener">横浜市磯子区 賃貸店舗一部 トップページ | 不動産会社様へ コンチネンタルビル HOME &gt; 神奈</a></span>
-  </div>
-  <div class="card-rent">33万円</div>
-  <div class="card-specs">
-    <span class="spec"><span class="sk">面積</span> <span class="sv">159.8㎡ (48.4坪)</span></span>
-    <span class="spec"><span class="sk">徒歩</span> <span class="sv">18分</span></span>
-    <span class="spec"><span class="sk">階</span> <span class="sv">1階</span></span>
-  </div>
-  <div class="card-location">📍 横浜市磯子区</div>
-  <textarea class="note-input" placeholder="メモ" oninput="setNote('テナントショップ:e-177852', this.value)"></textarea>
-  <div class="card-footer">
-    <select class="status-sel" onchange="setStatus('テナントショップ:e-177852', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
-    <a class="card-link" href="https://www.tenant-shop.com/detail/e-177852/" target="_blank" rel="noopener">詳細 →</a>
-  </div>
-</div>
-<div class="card" data-key="テンポスマート:234573" data-site="テンポスマート" data-status="未調査" data-new="true" data-first-seen="2026-12-11">
-  <div class="card-top">
-    <span class="priority-badge p3">優先3</span>
-    <span class="site-badge" style="background:#e8f5e9;color:#2e7d32">テンポスマート</span>
-    <span class="card-name"><a href="https://www.temposmart.jp/estates/234573" target="_blank" rel="noopener">ID 234573 磯子駅徒歩3分／39.3万円／39.3坪／スケルトン【飲食相談可】 賃料 432</a></span>
-  </div>
-  <div class="card-rent">39.3万円</div>
-  <div class="card-specs">
-    <span class="spec"><span class="sk">面積</span> <span class="sv">129.9㎡ (39.3坪)</span></span>
-    <span class="spec"><span class="sk">徒歩</span> <span class="sv">3分</span></span>
-    <span class="spec"><span class="sk">階</span> <span class="sv">2階</span></span>
-  </div>
-  <div class="card-location">🚉 ID 234573 磯子駅徒歩3分　📍 神奈川県横浜市磯子区森一丁目</div>
-  <textarea class="note-input" placeholder="メモ" oninput="setNote('テンポスマート:234573', this.value)"></textarea>
-  <div class="card-footer">
-    <select class="status-sel" onchange="setStatus('テンポスマート:234573', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
-    <a class="card-link" href="https://www.temposmart.jp/estates/234573" target="_blank" rel="noopener">詳細 →</a>
   </div>
 </div>
 <div class="card" data-key="HOMES:1457590008558" data-site="HOMES" data-status="未調査" data-new="false" data-first-seen="2026-10-22">
@@ -1018,6 +1018,25 @@ footer{text-align:center;padding:16px;font-size:0.73rem;color:#aaa}
   <div class="card-footer">
     <select class="status-sel" onchange="setStatus('アットホーム:6992899460', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
     <a class="card-link" href="https://www.athome.co.jp/rent_store/6992899460/" target="_blank" rel="noopener">詳細 →</a>
+  </div>
+</div>
+<div class="card" data-key="アットホーム:6988624750" data-site="アットホーム" data-status="未調査" data-new="false" data-first-seen="2026-12-11">
+  <div class="card-top">
+    <span class="priority-badge p3">優先3</span>
+    <span class="site-badge" style="background:#fff3e0;color:#e65100">アットホーム</span>
+    <span class="card-name"><a href="https://www.athome.co.jp/rent_store/6988624750/" target="_blank" rel="noopener">宮川マンション 1階の貸店舗</a></span>
+  </div>
+  <div class="card-rent">17.9万円</div>
+  <div class="card-specs">
+    <span class="spec"><span class="sk">面積</span> <span class="sv">119.7㎡ (36.2坪)</span></span>
+    <span class="spec"><span class="sk">徒歩</span> <span class="sv">14分</span></span>
+    <span class="spec"><span class="sk">階</span> <span class="sv">1階</span></span>
+  </div>
+  <div class="card-location">📍 川崎市川崎区浜町１丁目</div>
+  <textarea class="note-input" placeholder="メモ" oninput="setNote('アットホーム:6988624750', this.value)"></textarea>
+  <div class="card-footer">
+    <select class="status-sel" onchange="setStatus('アットホーム:6988624750', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
+    <a class="card-link" href="https://www.athome.co.jp/rent_store/6988624750/" target="_blank" rel="noopener">詳細 →</a>
   </div>
 </div>
 <div class="card" data-key="アットホーム:6993003870" data-site="アットホーム" data-status="未調査" data-new="false" data-first-seen="2026-12-01">
@@ -1286,6 +1305,25 @@ footer{text-align:center;padding:16px;font-size:0.73rem;color:#aaa}
     <a class="card-link" href="https://www.tenant-shop.com/detail/e-177886/" target="_blank" rel="noopener">詳細 →</a>
   </div>
 </div>
+<div class="card" data-key="テナントショップ:e-177852" data-site="テナントショップ" data-status="未調査" data-new="false" data-first-seen="2026-12-11">
+  <div class="card-top">
+    <span class="priority-badge p3">優先3</span>
+    <span class="site-badge" style="background:#ede7f6;color:#4527a0">テナントショップ</span>
+    <span class="card-name"><a href="https://www.tenant-shop.com/detail/e-177852/" target="_blank" rel="noopener">横浜市磯子区 賃貸店舗一部 トップページ | 不動産会社様へ コンチネンタルビル HOME &gt; 神奈</a></span>
+  </div>
+  <div class="card-rent">33万円</div>
+  <div class="card-specs">
+    <span class="spec"><span class="sk">面積</span> <span class="sv">159.8㎡ (48.4坪)</span></span>
+    <span class="spec"><span class="sk">徒歩</span> <span class="sv">18分</span></span>
+    <span class="spec"><span class="sk">階</span> <span class="sv">1階</span></span>
+  </div>
+  <div class="card-location">📍 横浜市磯子区</div>
+  <textarea class="note-input" placeholder="メモ" oninput="setNote('テナントショップ:e-177852', this.value)"></textarea>
+  <div class="card-footer">
+    <select class="status-sel" onchange="setStatus('テナントショップ:e-177852', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
+    <a class="card-link" href="https://www.tenant-shop.com/detail/e-177852/" target="_blank" rel="noopener">詳細 →</a>
+  </div>
+</div>
 <div class="card" data-key="テナントショップ:e-177799" data-site="テナントショップ" data-status="未調査" data-new="false" data-first-seen="2026-12-10">
   <div class="card-top">
     <span class="priority-badge p3">優先3</span>
@@ -1303,6 +1341,25 @@ footer{text-align:center;padding:16px;font-size:0.73rem;color:#aaa}
   <div class="card-footer">
     <select class="status-sel" onchange="setStatus('テナントショップ:e-177799', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
     <a class="card-link" href="https://www.tenant-shop.com/detail/e-177799/" target="_blank" rel="noopener">詳細 →</a>
+  </div>
+</div>
+<div class="card" data-key="テンポスマート:234573" data-site="テンポスマート" data-status="未調査" data-new="false" data-first-seen="2026-12-11">
+  <div class="card-top">
+    <span class="priority-badge p3">優先3</span>
+    <span class="site-badge" style="background:#e8f5e9;color:#2e7d32">テンポスマート</span>
+    <span class="card-name"><a href="https://www.temposmart.jp/estates/234573" target="_blank" rel="noopener">ID 234573 磯子駅徒歩3分／39.3万円／39.3坪／スケルトン【飲食相談可】 賃料 432</a></span>
+  </div>
+  <div class="card-rent">39.3万円</div>
+  <div class="card-specs">
+    <span class="spec"><span class="sk">面積</span> <span class="sv">129.9㎡ (39.3坪)</span></span>
+    <span class="spec"><span class="sk">徒歩</span> <span class="sv">3分</span></span>
+    <span class="spec"><span class="sk">階</span> <span class="sv">2階</span></span>
+  </div>
+  <div class="card-location">🚉 ID 234573 磯子駅徒歩3分　📍 神奈川県横浜市磯子区森一丁目</div>
+  <textarea class="note-input" placeholder="メモ" oninput="setNote('テンポスマート:234573', this.value)"></textarea>
+  <div class="card-footer">
+    <select class="status-sel" onchange="setStatus('テンポスマート:234573', this.value)"><option selected>未調査</option><option>調査中</option><option>検討中</option><option>見送り</option><option>削除</option></select>
+    <a class="card-link" href="https://www.temposmart.jp/estates/234573" target="_blank" rel="noopener">詳細 →</a>
   </div>
 </div>
 <div class="card" data-key="テンポスマート:234135" data-site="テンポスマート" data-status="未調査" data-new="false" data-first-seen="2026-12-10">
@@ -1507,7 +1564,7 @@ footer{text-align:center;padding:16px;font-size:0.73rem;color:#aaa}
   </div>
 </div>
 
-<footer>店舗物件自動収集ツール — 2026年12月11日 07:56 生成 ／ ステータスはブラウザに保存されます（「💾 ステータス保存」でdata/status.jsonにエクスポート可）</footer>
+<footer>店舗物件自動収集ツール — 2026年12月12日 07:54 生成 ／ ステータスはブラウザに保存されます（「💾 ステータス保存」でdata/status.jsonにエクスポート可）</footer>
 
 <script>
 const PREV_STATUSES = {};
