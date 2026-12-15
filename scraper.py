@@ -5,6 +5,9 @@
 import re
 import time
 import logging
+import subprocess
+import unicodedata
+from urllib.parse import quote
 from dataclasses import dataclass, asdict
 from pathlib import Path
 from typing import Optional
@@ -1062,7 +1065,149 @@ def scrape_temponw(cfg: dict, browser) -> list[Property]:
 # メインエントリ
 # ═══════════════════════════════════════════════════════
 # アットホームは別ブラウザで実行（セッション汚染を避けるため）
+LOCAL_PORTALS = {
+    "kotani": ("事業用不動産王", "https://www.kotani-net.com"),
+    "nextvillage": ("ネクストビレッジ", "https://www.nextvillage.co.jp"),
+    "urbankk": ("アーバン企画開発", "https://www.urbankk-tenpo-jimusyo.jp"),
+}
+
+
+def _public_html(url):
+    time.sleep(3)
+    try:
+        raw = subprocess.check_output([
+            "curl", "-fsSL", "--proto", "=https", "--max-time", "20", url
+        ])
+        return BeautifulSoup(raw.decode("utf-8", "replace"), "lxml")
+    except (OSError, subprocess.CalledProcessError) as exc:
+        logger.warning("取得失敗 %s: %s", url, exc)
+        return None
+
+
+def _compact(node):
+    return "".join(unicodedata.normalize("NFKC", node.get_text()).split())
+
+
+def _local_listing(card, site, root):
+    link = card.select_one(".object-name a[href]")
+    cells = card.select("td")
+    if not link or len(cells) < 5:
+        return
+    match = re.fullmatch(r"/kasi-tenpo/detail-([a-zA-Z0-9]+)/?", link["href"])
+    location = list(cells[0].stripped_strings)
+    price = re.match(r"([\d,.]+)万円", _compact(cells[2]))
+    rent = round(float(price[1].replace(",", "")) * 10000) if price else None
+    size = re.search(r"([\d.]+)m2", _compact(cells[4]))
+    if not (match and location and rent and size):
+        return
+    walk = re.search(r"徒歩(\d+)分", _compact(cells[1]))
+    name = link.get_text(strip=True)
+    floor = re.search(r"\s([0-9]+階)$", unicodedata.normalize("NFKC", name))
+    if "地下" in name:
+        floor = None
+    return Property(site, match[1], name, location[-1],
+                    rent, float(size[1]), int(walk[1]) if walk else None,
+                    location[0].split("/")[-1].strip() if len(location)>1 else "",
+                    floor[1] if floor else "", root + link["href"])
+
+
+def _local_floor(detail):
+    for row in detail.select("tr"):
+        text = _compact(row)
+        if "建階/階" in text or "階建/階" in text:
+            m = re.search(r"建(?:て)?/((?:地下|B)?[0-9]+階)(?!建)", text)
+            return m[1] if m else ""
+    return ""
+
+
+def scrape_local_portal(cfg, key):
+    site, root = LOCAL_PORTALS[key]
+    index = _public_html(root + "/kasi-tenpo/kanagawa/")
+    pattern = re.compile(r"^/kasi-tenpo/kanagawa/result/(?:kawasaki|yokohama)_\w+-city\.html$")
+    paths = dict.fromkeys(a["href"] for a in index.find_all("a", href=pattern)) if index else {}
+    if not paths:
+        raise ValueError(f"{site}: 対象区一覧を取得できません")
+    results, seen = [], set()
+    scanned = failures = 0
+    priority = ("miyamae", "sakae", "saiwai", "hodogaya", "kohoku")
+    for path in sorted(paths, key=lambda x: not x.endswith(tuple(f"_{w}-city.html" for w in priority))):
+        if failures >= 3:
+            logger.warning("%s: 連続取得失敗で巡回を中断", site)
+            break
+        page = path
+        visited = set()
+        while page and page not in visited:
+            visited.add(page)
+            soup = _public_html(root + page)
+            if not soup:
+                failures += 1
+                break
+            failures = 0
+            cards = soup.select(".article-object")
+            scanned += len(cards)
+            for card in cards:
+                p = _local_listing(card, site, root)
+                if not p or p.property_id in seen or not _matches_filter(p, cfg):
+                    continue
+                seen.add(p.property_id)
+                if not p.floor:
+                    detail = _public_html(p.url)
+                    if not detail:
+                        continue
+                    p.floor = _local_floor(detail)
+                if (p.floor or not cfg.get("floor_1f_only")) and _matches_filter(p, cfg):
+                    results.append(p)
+            page = next((a["href"] for a in soup.select("a[href]")
+                         if a.get_text(strip=True) == "次へ" and a["href"].startswith(path+"?")), None)
+    if not scanned:
+        raise ValueError(f"{site}: 一覧を取得できません")
+    logger.info("%s: %d区 一覧%d件 詳細対象%d件 採用%d件", site, len(paths), scanned, len(seen), len(results))
+    return results
+
+
+def _inukky_listing(card):
+    link = card.select_one("h2 a[href]")
+    if not link or not re.fullmatch(r"/buy_shop/\d+", link["href"]):
+        return
+    fields = {_compact(row.th): _compact(row.td) for row in card.select("tr") if row.th and row.td}
+    address = fields.get("所在地", "")
+    rent = _parse_rent(fields.get("賃料(坪単価)", "").split("(")[0])
+    size = re.match(r"([\d.]+)m2\([\d.]+坪\)/([12]階(?:~2階)?)$", fields.get("面積", ""))
+    if not rent or not size or not address.startswith(("神奈川県川崎市","神奈川県横浜市")):
+        return
+    transport = fields.get("交通", "").split("/")[-1]
+    walk = re.search(r"徒歩(\d+)分", transport)
+    station = transport.split("徒歩")[0]
+    name = address.removeprefix("神奈川県") + " " + link.get_text(strip=True)
+    return Property("イヌッキー", link["href"].split("/")[-1], name, address, rent,
+                    float(size[1]), int(walk[1]) if walk else None, station, size[2],
+                    "https://inuki-tenpo-r.jp" + link["href"])
+
+
+def scrape_inukky(cfg, browser):
+    results = []
+    bounds = [35,40,45,50,60,70,80,90,100]
+    bands = [f"{a}坪～{b}坪" for a,b in zip(bounds,bounds[1:])] + ["100坪以上"]
+    scanned = 0
+    for band in bands:
+        url = "https://inuki-tenpo-r.jp/buy_shop_search/area/" + quote("神奈川県-坪数" + band)
+        soup = _public_html(url)
+        if not soup:
+            continue
+        for card in soup.select("div.item"):
+            scanned += 1
+            p = _inukky_listing(card)
+            if p and _matches_filter(p, cfg):
+                results.append(p)
+    if not scanned:
+        raise ValueError("イヌッキー: 一覧を取得できません")
+    logger.info("イヌッキー: 一覧%d件 採用%d件", scanned, len(results))
+    return results
+
+
 SCRAPERS_MAIN = {
+    "inukky": scrape_inukky,
+    **{key: (lambda cfg, browser, k=key: scrape_local_portal(cfg, k)) for key in LOCAL_PORTALS},
     "homes":        scrape_homes,
     "temposmart":   scrape_temposmart,
     "inshokuten":   scrape_inshokuten,

@@ -121,7 +121,7 @@ def _area_close(a, b, tolerance: float = 3.0) -> bool:
     return abs(float(a) - float(b)) <= tolerance
 
 
-def remove_duplicate_properties(properties: list, status_map: dict, notes_map: dict, logger) -> list:
+def remove_duplicate_properties(properties: list, status_map: dict, notes_map: dict, logger, prev_keys=()) -> list:
     """重複物件を1件にまとめる。調査情報があるものを優先して残す。"""
     parent = list(range(len(properties)))
 
@@ -207,6 +207,7 @@ def remove_duplicate_properties(properties: list, status_map: dict, notes_map: d
         return (
             status_score.get(status_map.get(key, ""), 0),
             20 if notes_map.get(key) else 0,
+            key in prev_keys,
             8 if prop.area else 0,
             4 if prop.floor else 0,
             2 if prop.walk_minutes else 0,
@@ -229,7 +230,9 @@ def remove_duplicate_properties(properties: list, status_map: dict, notes_map: d
         props_sorted = sorted(props, key=score, reverse=True)
         keep = props_sorted[0]
         first_seen_values = sorted(p.first_seen for p in props_sorted if getattr(p, "first_seen", ""))
-        if first_seen_values:
+        if any(p.unique_key in prev_keys and not p.first_seen for p in props_sorted):
+            keep.first_seen = ""
+        elif first_seen_values:
             keep.first_seen = first_seen_values[0]
         unique.append(keep)
         removed += len(props_sorted) - 1
@@ -316,7 +319,7 @@ def main():
         properties = [p for p in properties if p.unique_key not in deleted_keys]
         logger.info(f"削除済み除外: {before - len(properties)} 件")
 
-    properties = remove_duplicate_properties(properties, status_map, notes_map, logger)
+    properties = remove_duplicate_properties(properties, status_map, notes_map, logger, prev_keys)
 
     # データ保存
     save_properties(properties, data_path)

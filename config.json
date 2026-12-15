@@ -19,6 +19,10 @@
     "tempodas":    true,
     "inuki_ichiba": true,
     "temponw":     true,
+    "kotani":      true,
+    "nextvillage": true,
+    "urbankk":     true,
+    "inukky":      true,
     "suumo":       false
   },
   "output": {
