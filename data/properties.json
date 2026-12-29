@@ -32,6 +32,22 @@
     "first_seen": "2026-12-15"
   },
   {
+    "site": "事業用不動産王",
+    "property_id": "645f2209f3c14f1173b1d0ae",
+    "name": "豊岡町戸建て 1階",
+    "address": "横浜市鶴見区豊岡町",
+    "rent": 385000,
+    "area": 143.96,
+    "walk_minutes": 5,
+    "nearest_station": "鶴見駅",
+    "floor": "1階",
+    "url": "https://www.kotani-net.com/kasi-tenpo/detail-645f2209f3c14f1173b1d0ae/",
+    "image_url": "",
+    "description": "",
+    "is_new": false,
+    "first_seen": "2026-12-29"
+  },
+  {
     "site": "テナントショップ",
     "property_id": "e-177797",
     "name": "横浜市南区 賃貸店舗・事務所 トップページ | 不動産会社様へ 鬼島マンション 1階 HOME > ",
@@ -282,7 +298,7 @@
     "nearest_station": "坪単価 ご相談 最寄駅 片倉町駅 徒歩 5分",
     "floor": "1階",
     "url": "https://www.temposmart.jp/estates/235283",
-    "image_url": "",
+    "image_url": "https://thumbnail.temposmart.jp/thumbnail/public/estates/235283/images/17973060761257tcISEx1zI1nNzdsQiJiXcjIIpW.jpg.webp",
     "description": "",
     "is_new": false,
     "first_seen": "2026-12-15"
@@ -314,7 +330,7 @@
     "nearest_station": "ID 234435 戸塚駅 徒歩10分",
     "floor": "1F",
     "url": "https://www.temposmart.jp/estates/234435",
-    "image_url": "https://thumbnail.temposmart.jp/thumbnail/public/estates/234435/images/17969469357816B81nQS3Bn9uE5zca77DdT0XaHn.png.webp",
+    "image_url": "",
     "description": "",
     "is_new": false,
     "first_seen": "2026-12-11"
@@ -330,7 +346,7 @@
     "nearest_station": "ID 233472 上星川駅 徒歩18分",
     "floor": "1階",
     "url": "https://www.temposmart.jp/estates/233472",
-    "image_url": "https://thumbnail.temposmart.jp/thumbnail/public/estates/233472/images/17966337749636CxLTRV6koyMlC2Hq6HMQetojdd.JPG.webp",
+    "image_url": "",
     "description": "",
     "is_new": false,
     "first_seen": "2026-12-11"
@@ -938,7 +954,7 @@
     "nearest_station": " 神奈川県 横浜市金沢区 六浦駅 徒歩28分",
     "floor": "2階",
     "url": "https://tempodas.com/search/detail/2642928/",
-    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2Fdd629d05-139d-4073-987e-6c897656dbe1%2F2642928.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3Drt-tempodas-server%2540rcl-tempodas.iam.gserviceaccount.com%252F20261227%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261227T023347Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3Dd58dbf3b7febedc1e4b048c18e80145bbef93ed8ea8126b5b533545c90c1f465891201b415ec7d216fe448ef719e5e165bb76f5034ea38d43f1a4b58767bdb60b02118309b68e3fa1ee070a5bab93f400e75498266ada4b59cb1d80f6637fde9ba7ab11bc4a0ea3cd8a1a5c797792824b4eeaed686ea1ffb6fcab5ea8cfb46397ca7b021a7481ce1b71b416bce844847e25839a3ff9de01462a8ba71ccc6e074b6515dbf34804462447d877eb98de54b2c3e2a777fe94a7a0d5c8bb67eb5372ade1d23db7d17bdb3af368d1e05dad1ca6ed90c50be3ac79dd0d496bd622165dc86e6da14c3281732df50c75ff7d61b3c88ffba38402bb67a0be45613f6d84a3a&w=1200&q=75",
+    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2Fdd629d05-139d-4073-987e-6c897656dbe1%2F2642928.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3Drt-tempodas-server%2540rcl-tempodas.iam.gserviceaccount.com%252F20261228%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261228T031137Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3D4fcf2fd7e181d05c964c09213aef8e5446d69f785b574d2b429ecd7d7ba8ab2ff8fa570f1b879f7c695939f019f24ecc58e5b6d7fe87009511ecf0442c340cd22c75d31004a7a90ad06fd8775d1fb9a31ecaf398000061371282fe9fda3479875e851abcb7cc578efde40122581098a0efff4be0ef3f9951c40326be3acbee5dc3fe413055909916855e75361fd2cd8366df6d44b0c4622cf73a7db7250bde36d6fc241b358985895b178c1c1e155da5059e4b257543e1a41a0bc30d7e814b6105dca584f1947684ed030b5bbf92322f3d2a43ee5ba6e06bc51917de4c824c39a794c4d73008c49ead7d10607b3a3b08d3f70fd2a8c3710a29adf23a9ac28de3&w=1200&q=75",
     "description": "",
     "is_new": false,
     "first_seen": "2026-11-24"
@@ -954,26 +970,10 @@
     "nearest_station": "神奈川県 横浜市青葉区 市が尾駅 徒歩10分",
     "floor": "2階",
     "url": "https://tempodas.com/search/detail/2696148/",
-    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2F805bcebb-949c-4354-85f9-570191b35699%2F2696148.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3Drt-tempodas-server%2540rcl-tempodas.iam.gserviceaccount.com%252F20261227%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261227T002416Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3Dd0267f0e011debf162f3ae23c19df6c56e16b847874d82b3c258c920144db9d8e4c72effae3b401a4d7b1e4f99c526749c7b1df131678c59c392b1836f2b61d097f3d1136aaa58818adc8288cae22ac5218451c6e92cdc0251c6122189eec0cb5abb3fe1a9f4557ae67fa05eea868eabd5f437e1770873c0b4c1328d8bcbcbd4aee63c34252afb0a15dcc33ef5ca4037ef89dd107e25253a071e5444739a358e83b54a5c83c134f48bc7c1c8ed2bb43b92fa4303747ad2cd90a09c1ee4ed357ae820fe2dbfad007113f9dd5af0b4d5c77dd5f4a5f8eed33ea0c326b8a9ac86ac0639144d7924dec81675522e88bbe37770c621382b650b1e8f331e48f90a1e6d&w=1200&q=75",
+    "image_url": "/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Frcl-tempodas.appspot.com%2Ftenant%2Fattachment%2F805bcebb-949c-4354-85f9-570191b35699%2F2696148.png%3FX-Goog-Algorithm%3DGOOG4-RSA-SHA256%26X-Goog-Credential%3Drt-tempodas-server%2540rcl-tempodas.iam.gserviceaccount.com%252F20261229%252Fauto%252Fstorage%252Fgoog4_request%26X-Goog-Date%3D20261229T003824Z%26X-Goog-Expires%3D259200%26X-Goog-SignedHeaders%3Dhost%26X-Goog-Signature%3D5c7e3e89d91c27b93cac58410602a393ae84bdabae8e63b65da1e27bf1c21cd7312c954cc9815940c26a962ddac1cec44b155d9e80cf2e7b3667ba77a1b6c95ad44c4b56e95be13dde01e1f23a0189f949637eceb04b04053474f6f7b09057d59d5750fb9850dca196d523ab9f5084cde3c7d658a2942d2ea7622f3b9ae474c230f61ee058e3c6aa886a296b02523c028f524a9b27f0d61b6fd4d26a760d3abc97992c292578bc891dae3be5e2eabfe3a88f91bb24691506bdaa286d4fe1fbf0edefeed024a3a76e1f7faebd4b45cbc01ec33850b2533b064bdaee28b762f80de50f23e160f027f92cd9d7c3d8b1d77d94f4e67970564762673b7e7df7a445ff&w=1200&q=75",
     "description": "",
     "is_new": false,
     "first_seen": "2026-12-11"
-  },
-  {
-    "site": "アットホーム",
-    "property_id": "6978974955",
-    "name": "川崎市麻生区 百合丘１丁目(百合ヶ丘駅) の貸店舗",
-    "address": "川崎市麻生区百合丘１丁目",
-    "rent": 143000,
-    "area": 145.51,
-    "walk_minutes": 4,
-    "nearest_station": "",
-    "floor": "",
-    "url": "https://www.athome.co.jp/rent_store/6978974955/",
-    "image_url": "",
-    "description": "",
-    "is_new": false,
-    "first_seen": "2026-11-29"
   },
   {
     "site": "アットホーム",
